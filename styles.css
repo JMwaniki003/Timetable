@@ -1,1 +1,63 @@
+body {
+      font-family: Arial, sans-serif;
+          margin: 20px;
+              background: #fafafa;
+                }
+                  h1 {
+                      text-align: center;
+                          margin-bottom: 20px;
+                            }
+                              table {
+                                  width: 100%;
+                                      border-collapse: collapse;
+                                          font-size: 11px;
+                                            }
+                                              th, td {
+                                                  border: 1px solid #333;
+                                                      padding: 4px;
+                                                          text-align: center;
+                                                              vertical-align: middle;
+                                                                }
+                                                                  th {
+                                                                      background: #f2f2f2;
+                                                                          font-weight: bold;
+                                                                            }
+                                                                              .break {
+                                                                                  background: #e0e0e0;
+                                                                                      font-weight: bold;
+                                                                                        }
+                                                                                          .lunch {
+                                                                                              background: #d0f0d0;
+                                                                                                  font-weight: bold;
+                                                                                                    }
+                                                                                                      .special {
+                                                                                                          background: #f9e0d0;
+                                                                                                              font-weight: bold;
+                                                                                                                }
+                                                                                                                  td[rowspan] {
+                                                                                                                      font-weight: bold;
+                                                                                                                          background: #f0f0f0;
+                                                                                                                            }
+                                                                                                                            </style>
+                                                                                                                                                                                                                                                                                                                                <td>Yr.7</td><td>MATH11</td><td>SCIENCE9</td><td class="break">BREAK</td><td>MATH11</td><td>ART18</td><td>PE13</td><td class="lunch">LUNCH</td><td>HIST1</td><td>ENG17</td><td class="special" rowspan="5">MIND LECTURE</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                    <tr><td>Yr.8</td><td>ENG17</td><td>LIB</td><td class="break"></td><td>ENG17</td><td>GEO15</td><td>BUS11</td><td class="lunch"></td><td>GEO15</td><td>MATH4</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                        <tr><td>Yr.9</td><td>SCIENCE9</td><td>ENG17</td><td class="break"></td><td>ENG7</td><td>PHY9</td><td>PHY9</td><td class="lunch"></td><td>MATH4</td><td>GEO15</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                            <tr><td>Yr.10</td><td>MATH4</td><td>CHEM19</td><td class="break"></td><td>CHEM3</td><td>ENG17</td><td>PE13</td><td class="lunch"></td><td>SCIENCE9</td><td>MUSIC8</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                <tr><td>Yr.11</td><td>BUS4</td><td>BUS4</td><td class="break"></td><td>HIST1</td><td>ENG17</td><td>ICT2</td><td class="lunch"></td><td>ICT2</td><td>ICT2</td><td></td></tr>
 
+                                                                                                                                                                                                                                                                                                                                                    <!-- FRIDAY -->
+                                                                                                                                                                                                                                                                                                                                                        <tr><td rowspan="5">FRI</td>
+                                                                                                                                                                                                                                                                                                                                                              <td>Yr.7</td><td>MATH11</td><td>ICT2</td><td class="break">BREAK</td><td>ICT2/SWA13</td><td>ICT2/SWA13</td><td>HIST10</td><td class="lunch">LUNCH</td><td>ICT2</td><td>ICT2</td><td class="special" rowspan="5">GAMES</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                                  <tr><td>Yr.8</td><td>ENG17</td><td>GEO15</td><td class="break"></td><td>MATH4</td><td>CHEM19</td><td>ENG7</td><td class="lunch"></td><td>BUS11</td><td>SWA13/FRES/CH16</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                                      <tr><td>Yr.9</td><td>SCIENCE9</td><td>LIB</td><td class="break"></td><td>CHEM3</td><td>GEO15</td><td>PE13</td><td class="lunch"></td><td>BUS15/CH6/FRE5</td><td>BIO19</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                                          <tr><td>Yr.10</td><td>MATH4</td><td>CHEM19</td><td class="break"></td><td>ENG7</td><td>MATH4</td><td>MATH4</td><td class="lunch"></td><td>HIST10</td><td>HIST10</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                                              <tr><td>Yr.11</td><td>BIO3</td><td>BIO3</td><td class="break"></td><td>ENG7</td><td>MATH4</td><td>MATH4</td><td class="lunch"></td><td>HIST10</td><td>HIST10</td><td></td></tr>
+                                                                                                                                                                                                                                                                                                                                                                                </tbody>
+                                                                                                                                                                                                                                                                                                                                                                                </table>
+
+                                                                                                                                                                                                                                                                                                                                                                                <p><small>
+                                                                                                                                                                                                                                                                                                                                                                                Teacher Codes: 1 Jackline; 2 Joseph; 3 Pauline; 4 Ken; 5 Brilliant; 6 Philip; 7 Ann S; 8 Kinawy; 9 Kitwana; 10 Stephen; 11 Amos; 12 Maureen; 13 Joel; 14 Evans; 15 Fred; 16 Allan; 17 Jilian; 18 Oliver; 19 Karen.
+                                                                                                                                                                                                                                                                                                                                                                                </small></p>
+
+                                                                                                                                                                                                                                                                                                                                                                                </body>
+                                                                                                                                                                                                                                                                                                                                                                                </html>
